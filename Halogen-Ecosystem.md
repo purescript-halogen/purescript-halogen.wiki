@@ -16,10 +16,14 @@ The libraries listed here may be outdated and not use the latest version of Halo
 ### Libraries for Component Development
 
 - [Color picker](https://github.com/slamdata/purescript-colorpicker-halogen) - A bunch of components that can be used to build a color picker
-- [Formless](https://github.com/thomashoneyman/purescript-halogen-formless) - A renderless component that helps you build forms
 - [Proxy](https://github.com/slamdata/purescript-halogen-proxy) - Utility component that proxies an inner component to hide all/part of its query algebra
-- [Renderless](https://github.com/thomashoneyman/purescript-halogen-renderless) - Helper functions & templates for building renderless components in Halogen. In other words, implement a component's behavior and state but delegate its rendering to the developer using it
-- [Select](https://github.com/citizennet/purescript-halogen-select) building blocks for common selection UI (e.g. dropdown menu, typeahead, autcomplete, multi-select, calendar, image picker, etc.)
+
+#### Renderless Components
+Renderless components implement behavior, state, input, and output, but delegate rendering to the user. See the [renderless](https://github.com/thomashoneyman/purescript-halogen-renderless) library for more.
+
+- [Renderless](https://github.com/thomashoneyman/purescript-halogen-renderless) - Helper functions & templates for building renderless components in Halogen.
+- [Select](https://github.com/citizennet/purescript-halogen-select) Renderless building blocks for common selection UI (e.g. dropdown menu, typeahead, autcomplete, multi-select, calendar, image picker, etc.)
+- [Formless](https://github.com/thomashoneyman/purescript-halogen-formless) - A renderless component that helps you build forms in Halogen
 
 ### Reusable Components (Standalone)
 
