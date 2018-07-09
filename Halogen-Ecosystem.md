@@ -1,6 +1,10 @@
 - [Most popular Halogen Libraries](https://github.com/xgrommx/halogen-ecosystem) (not sure how up-to-date this listing is)
 - [Halogen Project Template](https://github.com/slamdata/purescript-halogen-template) - Template for starting a fresh project using the Halogen library
 
+## Disclaimer
+
+The libraries listed here may be outdated and not use the latest version of Halogen
+
 ### Utilities 
 
 - [SVG](https://github.com/kwohlfahrt/purescript-halogen-svg) - A collection of SVG elements for Halogen
